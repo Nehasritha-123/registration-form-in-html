@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        body {
+            font-family: Verdana;
+            background: linear-gradient(135deg, #99ccff, #cce6ff);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        form {
+            background: #fefefe;
+            padding: 16px 28px;
+            border-radius: 10px;
+            box-shadow: 0 0 12px #99ccff;
+            width: 330px;
+        }
+
+        fieldset {
+            border: 2px solid #3366cc;
+            border-radius: 10px;
+            margin: 7px 0;
+            background: #f4faff;
+            transition: 0.4s, transform 0.3s;
+        }
+
+        fieldset:hover {
+            box-shadow: 0 0 10px #3366cc, 0 0 18px #b3d9ff;
+            transform: scale(1.03);
+        }
+
+        legend {
+            color: #336699;
+            font-weight: bold;
+            font-size: 15px;
+            transition: 0.3s;
+        }
+
+        legend:hover {
+            color: #ff6699;
+            text-shadow: 0 0 6px #ffb3d9;
+        }
+
+        input,
+        select {
+            width: 100%;
+            margin: 4px 0;
+            padding: 6px 25px 6px 8px;
+            border: 1px solid #99ccee;
+            border-radius: 6px;
+            background-repeat: no-repeat;
+            background-position: right 5px center;
+        }
+
+        button {
+            width: 48%;
+            padding: 8px;
+            border: none;
+            border-radius: 8px;
+            background: #3366cc;
+            color: #fff;
+            cursor: pointer;
+            transition: 0.4s;
+        }
+
+        button:hover {
+            box-shadow: 0 0 10px #3366cc, 0 0 18px #b3d9ff;
+            text-shadow: 1px 1px #b3d9ff;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+
+<body>
+    <form>
+        <img src="https://via.placeholder.com/80x50?text=Logo" style="display:block;margin:0 auto 10px;">
+        <!-- school logo -->
+        <h3 style="text-align:center;color:#336699;font-size:20px;">Student Signup Form</h3>
+        <fieldset>
+            <legend>Personal Details</legend><input placeholder="📘 Full Name"><input type="date">
+            <div style="display:flex;gap:12px;align-items:center;"><label><input type="radio" name="gender">
+                    Male</label><label><input type="radio" name="gender"> Female</label></div>
+        </fieldset>
+        <fieldset>
+            <legend>Contact Info</legend><input type="email" placeholder="✉️ Email Address"><input type="tel"
+                placeholder="📞 Phone Number">
+        </fieldset>
+        <fieldset>
+            <legend>Academic Info</legend><select>
+                <option>Grade</option>
+                <option>6</option>
+                <option>7</option>
+                <option>8</option>
+            </select><input placeholder="🏫 School Name">
+        </fieldset>
+        <fieldset>
+            <legend>Submit</legend><button>Register</button><button type="reset">Reset</button>
+        </fieldset>
+    </form>
+</body>
+
+</html>
